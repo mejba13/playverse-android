@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlayVerse</string>
+
+    <!-- Top bar -->
+    <string name="top_brand">Gamehaven</string>
+    <string name="cd_brand_dropdown">Switch storefront</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_favorites">Favorites</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_favorite_toggle">Toggle favorite</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <!-- Home -->
+    <string name="home_hero_headline">Find your perfect game</string>
+    <string name="home_hero_sub">Curated worlds, hand-picked stories — every week.</string>
+    <string name="home_section_popular">Most popular</string>
+    <string name="home_section_recent">Recently viewed</string>
+    <string name="home_empty_category">No games match this category yet.</string>
+    <string name="see_all">See all</string>
+    <string name="hot_picks">Hot Picks</string>
+    <string name="banner_tagline_1">LIMITED-TIME DISCOUNTS AWAIT!</string>
+    <string name="banner_tagline_2">PIXEL HEROES UNLEASHED!</string>
+    <string name="banner_tagline_3">EPIC SUMMER SALE NOW</string>
+
+    <!-- Filter chips -->
+    <string name="chip_popular_picks">Popular picks</string>
+    <string name="chip_epic_adventures">Epic adventures</string>
+    <string name="chip_realistic_sims">Realistic sims</string>
+    <string name="chip_indie_gems">Indie gems</string>
+    <string name="chip_action">Action</string>
+
+    <!-- Pricing -->
+    <string name="buy_now">Buy now</string>
+    <string name="buy_now_short">Buy now</string>
+    <string name="owned">Owned</string>
+    <string name="play">Play</string>
+    <string name="price_format">$%1$s</string>
+
+    <!-- Detail -->
+    <string name="detail_section_description">About this game</string>
+    <string name="detail_section_details">Details</string>
+    <string name="detail_section_screenshots">Screenshots</string>
+    <string name="detail_section_reviews">Player reviews</string>
+    <string name="detail_reviews_see_all">See all reviews</string>
+    <string name="detail_reviews_filter_helpful">Most helpful</string>
+    <string name="detail_reviews_filter_recent">Recent</string>
+    <string name="detail_reviews_filter_critical">Critical</string>
+    <string name="detail_reviews_empty">Be the first to share your thoughts on this one.</string>
+    <string name="detail_rating_format">Rated %1$s — %2$s</string>
+    <string name="detail_countdown_format">Hurry! Offer expires in %1$s</string>
+    <string name="cd_esrb_badge">ESRB rating badge</string>
+    <string name="cd_close_viewer">Close viewer</string>
+    <string name="detail_release">Release</string>
+    <string name="detail_publisher">Publisher</string>
+    <string name="detail_publisher_value">PlayVerse Studios</string>
+    <string name="detail_genre">Genre</string>
+
+    <!-- Store -->
+    <string name="store_title">Store</string>
+    <string name="store_tab_latest">Latest</string>
+    <string name="store_tab_curated">Curated collections</string>
+    <string name="store_tab_exclusive">Exclusive offers</string>
+    <string name="store_section_brand_new">Brand new adventures</string>
+    <string name="store_section_reserve">Reserve upcoming</string>
+    <string name="store_section_try">Try before buy</string>
+    <string name="badge_free_trial">Free trial</string>
+    <string name="badge_pre_order">Pre-order now</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search games, genres, studios</string>
+    <string name="search_section_trending">Trending now</string>
+    <string name="search_section_results">Results</string>
+    <string name="search_empty_title">Search the PlayVerse catalog</string>
+    <string name="search_empty_subtitle">Try \"adventure\", \"cozy\", \"rpg\" — or paste a Steam handle.</string>
+    <string name="search_no_results_title">No matches</string>
+    <string name="search_no_results_subtitle">We couldn\'t find anything matching \"%1$s\".</string>
+    <string name="search_results_count">%1$d results</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_tab_wishlist">Wishlist</string>
+    <string name="library_tab_owned">Owned</string>
+    <string name="library_empty_wishlist_title">Your wishlist is empty</string>
+    <string name="library_empty_wishlist_subtitle">Tap the heart on any game to save it for later.</string>
+    <string name="library_empty_owned_title">Nothing in your library yet</string>
+    <string name="library_empty_owned_subtitle">Games you purchase will show up here ready to play.</string>
+
+    <!-- Cart / Checkout / Orders -->
+    <string name="cart_title">Cart</string>
+    <string name="cart_subtotal">Subtotal</string>
+    <string name="cart_taxes">Taxes &amp; fees</string>
+    <string name="cart_total">Total</string>
+    <string name="cart_taxes_value">Calculated at checkout</string>
+    <string name="cart_checkout">Checkout</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Add a game from the store and it\'ll show up here.</string>
+    <string name="cart_remove">Remove</string>
+    <string name="cd_cart">Cart</string>
+    <string name="cd_cart_badge_format">%1$d in cart</string>
+    <string name="cta_added_to_cart">Added to cart</string>
+    <string name="cta_in_cart">In cart · View</string>
+    <string name="cta_add_to_cart">Add to cart</string>
+    <string name="cta_play">Play</string>
+
+    <string name="checkout_title">Checkout</string>
+    <string name="checkout_section_payment">Payment method</string>
+    <string name="checkout_section_summary">Order summary</string>
+    <string name="checkout_place_order">Place order</string>
+    <string name="checkout_processing">Processing…</string>
+
+    <string name="confirm_title">Order confirmed</string>
+    <string name="confirm_subtitle">Your library has been updated. Receipt sent to %1$s.</string>
+    <string name="confirm_email_value">alex.riven@example.com</string>
+    <string name="confirm_order_id_format">Order %1$s</string>
+    <string name="confirm_cta_view_orders">View orders</string>
+    <string name="confirm_cta_back_home">Back to home</string>
+
+    <string name="orders_title">Orders &amp; receipts</string>
+    <string name="orders_empty_title">No orders yet</string>
+    <string name="orders_empty_subtitle">Your purchase history will appear here once you check out.</string>
+    <string name="orders_status_completed">Completed</string>
+    <string name="orders_status_refunded">Refunded</string>
+    <string name="orders_status_processing">Processing</string>
+    <string name="orders_lines_format">%1$d item(s)</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting_morning">Good morning</string>
+    <string name="dashboard_greeting_afternoon">Good afternoon</string>
+    <string name="dashboard_greeting_evening">Good evening</string>
+    <string name="dashboard_section_continue">Continue playing</string>
+    <string name="dashboard_section_subscription">Membership</string>
+    <string name="dashboard_section_recent_orders">Recent orders</string>
+    <string name="dashboard_section_recommended">Recommended for you</string>
+    <string name="dashboard_view_all">View all</string>
+    <string name="dashboard_subscription_active">Active · %1$s</string>
+    <string name="dashboard_subscription_perks">%1$d included perks</string>
+    <string name="dashboard_subscription_manage">Manage</string>
+
+    <!-- Search filters -->
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_free">Free</string>
+    <string name="search_filter_under20">Under $20</string>
+    <string name="search_filter_preorder">Pre-order</string>
+    <string name="search_filter_rpg">RPG</string>
+    <string name="search_filter_indie">Indie</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_level_format">Level %1$d</string>
+    <string name="profile_xp_format">%1$d / %2$d XP</string>
+    <string name="profile_stat_owned">Owned</string>
+    <string name="profile_stat_achievements">Achievements</string>
+    <string name="profile_stat_hours">Hours</string>
+    <string name="profile_section_account">Account</string>
+    <string name="profile_section_preferences">Preferences</string>
+    <string name="profile_section_support">Support</string>
+    <string name="profile_row_orders">Orders &amp; receipts</string>
+    <string name="profile_row_payment">Payment methods</string>
+    <string name="profile_row_subscriptions">Subscriptions</string>
+    <string name="profile_row_notifications">Notifications</string>
+    <string name="profile_row_appearance">Appearance</string>
+    <string name="profile_row_language">Language</string>
+    <string name="profile_row_help">Help &amp; FAQ</string>
+    <string name="profile_row_contact">Contact PlayVerse</string>
+    <string name="profile_row_logout">Sign out</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_store">Store</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_profile">Profile</string>
+</resources>

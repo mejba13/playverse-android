@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors the Compose palette (PlayVersePalette.kt) so the pre-Compose
+         splash/window flash is on-brand instead of stock white. Update both
+         when the palette changes. -->
+    <color name="background">#0A0714</color>
+    <color name="surface">#14102A</color>
+    <color name="surface_elevated">#1E1839</color>
+    <color name="primary">#A78BFA</color>
+    <color name="primary_deep">#7C3AED</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="ic_launcher_background">#0A0714</color>
+</resources>

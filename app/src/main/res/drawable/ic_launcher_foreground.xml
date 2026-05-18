@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized "P" mark for PlayVerse, in primary purple. -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M40,30 h18 a18,18 0 0,1 0,36 h-12 v18 h-18 v-54 z M46,42 v12 h12 a6,6 0 0,0 0,-12 z" />
+</vector>
